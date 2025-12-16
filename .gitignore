@@ -1,0 +1,9 @@
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Ignore huge folders
+__pycache__/
+
+# Ignore environment variables (Safety first!)
+.env
